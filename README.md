@@ -6,6 +6,8 @@ https://kozka.github.io/valkyrie-universalis/
 <img width="1325" height="687" alt="imagen" src="https://github.com/user-attachments/assets/67758e5e-d1f4-4d46-a0e1-66adab79ccfa" />
 
 
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 Los escenarios que por un motivo u otro no se han publicado en español, están aquí traducidos para poder descargarlos y jugarlos sin problemas
 
 Voy a compartir el fichero de uno de los escenarios que lleva 2 años y medio esperando para que el autor los suba traducidos, y como ya nos hemos cansado de esperar, los vamos a poner para que el que quiera se los instale y los juegue, así como otros que se puedan encontrar en circunstancias parecidas (Una noche en Wiltshire). 
